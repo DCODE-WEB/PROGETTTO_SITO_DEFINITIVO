@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoxyAi</title>
+    <link rel="stylesheet" href="style.css">   
+</head>
+
+
+
+
+<body>
+    <!-- Sidebar per la lista delle chat -->
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <button class="new-chat-btn" id="new-chat-btn">Nuova Chat</button>
+        </div>
+        <ul class="chat-list" id="chat-list">
+            <!-- Le chat verranno aggiunte dinamicamente -->
+        </ul>
+    </div>
+
+    <!-- Menu contestuale (nascosto inizialmente) -->
+    <div class="context-menu" id="context-menu">
+        <div class="context-menu-item" id="copy-chat">Copia intera chat</div>
+        <div class="context-menu-item" id="duplicate-chat">Duplica chat</div>
+        <div class="context-menu-item" id="rename-chat">Rinomina chat</div>
+        <div class="context-menu-divider"></div>
+        <div class="context-menu-item" id="delete-chat">Elimina chat</div>
+    </div>
+
+    <!-- Area principale con la chat attiva -->
+    <div class="main">
+        <div class="chat-container">
+            <!-- Header con titolo del chatbot -->
+            <div class="chat-header">
+                <h2>BoxyAi Chatbot</h2>
+            </div>
+            <!-- Area dove vengono visualizzati i messaggi -->
+            <div class="chat-messages" id="chat-messages">
+                <!-- Messaggio iniziale del bot -->
+                <div class="message bot">Ciao! Sono BoxyAi. Come posso aiutarti oggi?</div>
+            </div>
+            <!-- Area per input utente e pulsante invio -->
+            <div class="chat-input">
+                <input type="text" id="user-input" placeholder="Scrivi un messaggio...">
+                <button id="send-button">Invia</button>
+            </div>
+        </div>
+    </div>
+    
+    <div>
+         <img src="" alt="">
+    </div>
+
+    <input type="hidden" id="hf-api-key" value="AIzaSyADmPvHqKSyGe1ZHX46brOImQeS5pydxX8">
+ 
+    <script src="script.js"></script>
+</body>
+</html>
